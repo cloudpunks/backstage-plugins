@@ -40,15 +40,15 @@
     "postpack": "backstage-cli package postpack"
   },
   "dependencies": {
-    "@backstage/core-plugin-api": "^1.13.0",
-    "@backstage/frontend-plugin-api": "^1.0.0",
-    "@backstage/plugin-catalog-react": "^4.0.0",
-    "@backstage/ui": "^0.20.0"
+    "@backstage/core-plugin-api": "^1.13.1",
+    "@backstage/frontend-plugin-api": "^1.1.0",
+    "@backstage/plugin-catalog-react": "^4.1.0",
+    "@backstage/ui": "^0.20.1"
   },
   "devDependencies": {
-    "@backstage/catalog-model": "^1.10.3",
-    "@backstage/cli": "^0.36.8",
-    "@backstage/frontend-test-utils": "^1.0.0",
+    "@backstage/catalog-model": "^1.10.4",
+    "@backstage/cli": "^0.37.0",
+    "@backstage/frontend-test-utils": "^1.0.1",
     "@testing-library/dom": "^10.0.0",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.0.0",
