@@ -2,7 +2,7 @@
 
 [tools]
 node = "26"
-prek = "0.6.1"
+prek = "0.6.2"
 yarn = "4.19.0"
 
 "github:SemRels/semrel" = "0.31.2"
